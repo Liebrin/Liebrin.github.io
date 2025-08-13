@@ -1,0 +1,116 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  /* Tipografía base */
+  body {
+    font-family: 'Segoe UI', sans-serif;
+    line-height: 1.5;
+  }
+  
+  /* Página principal */
+  body.main-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #bbf4f2;
+    padding: 20px;
+    text-align: center;
+  }
+  
+  .container {
+    max-width: 500px;
+    width: 100%;
+  }
+  
+  .container h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    color: #2c3e50;
+  }
+  
+  .container p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+    color: #34495e;
+  }
+  
+  .btn {
+    display: inline-block;
+    padding: 14px 28px;
+    background-color: #2c3e50;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: background 0.3s;
+  }
+  
+  .btn:hover {
+    background-color: #1abc9c;
+  }
+  
+  /* Página del chatbot */
+  body.chat-page {
+    background-color: #e8f0fe;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+  }
+  
+  .chat-container {
+    background: white;
+    width: 100%;
+    max-width: 800px;
+    height: 90vh;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+  }
+  
+  #chatbot {
+    flex: 1;
+    width: 100%;
+    height: 100%;
+  }
+  
+  /* RESPONSIVE */
+  @media (max-width: 768px) {
+    .container h1 {
+      font-size: 2rem;
+    }
+  
+    .container p {
+      font-size: 1rem;
+    }
+  
+    .btn {
+      font-size: 0.95rem;
+      padding: 12px 24px;
+    }
+  
+    .chat-container {
+      height: 100vh;
+      border-radius: 0;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .container h1 {
+      font-size: 1.7rem;
+    }
+  
+    .btn {
+      width: 100%;
+      padding: 14px 0;
+    }
+  }
+  
